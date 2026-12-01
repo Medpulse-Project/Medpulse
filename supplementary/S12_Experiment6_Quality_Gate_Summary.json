@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "quality_gate_count": 156,
+  "full_recomputation_checks": 132,
+  "raw_valid_events": 82764,
+  "patients": 1000,
+  "episode_rows": 6000,
+  "test_rows": 1200,
+  "independent_clinical_validation": false,
+  "clinical_misuse_labels": false,
+  "data_format": "original synthetic CMS histories + simulated prospective dispense events",
+  "model_target": "simulation-generated latent assignment, not clinical diagnosis"
+}

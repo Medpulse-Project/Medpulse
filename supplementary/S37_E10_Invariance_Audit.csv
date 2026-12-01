@@ -1,0 +1,10 @@
+experiment,setting,worlds,n_patients,heldout_worlds,heldout_positive_worlds,unchanged_labels,same_index_date_fraction_vs_control,same_target_drug_fraction_vs_control,min_worlds_per_patient,training_patients,validation_patients,test_patients
+10A,target_5,6000,1000,1200,399,True,1.0,1.0,6,600,200,200
+10A,target_7,6000,1000,1200,399,True,0.0,1.0,6,600,200,200
+10A,target_9,6000,1000,1200,399,True,0.0,1.0,6,600,200,200
+10B,fixed_index_5,6000,1000,1200,399,True,1.0,1.0,6,600,200,200
+10B,fixed_index_7,6000,1000,1200,399,True,1.0,1.0,6,600,200,200
+10B,fixed_index_9,6000,1000,1200,399,True,1.0,1.0,6,600,200,200
+10C,background_3,6000,1000,1200,399,True,1.0,1.0,6,600,200,200
+10C,background_5,6000,1000,1200,399,True,1.0,1.0,6,600,200,200
+10C,background_7,6000,1000,1200,399,True,1.0,1.0,6,600,200,200

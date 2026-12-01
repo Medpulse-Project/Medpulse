@@ -1,0 +1,4 @@
+split,n,positive,accuracy,precision,recall,specificity,f1,auroc,auprc,brier,false_alert_rate,TP,FP,TN,FN
+Train,9600,3800,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,3800,0,5800,0
+Validation,3200,1267,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,1267,0,1933,0
+Test,3200,1267,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,1267,0,1933,0

@@ -1,0 +1,6 @@
+prefix_pct,n_rows,n_patients,train_patients,validation_patients,test_patients,n_test_positive,no_shared_patients,no_duplicate_episode_ids,no_missing_predictors,six_worlds_each
+55,6000,1000,600,200,200,399,True,True,True,True
+65,6000,1000,600,200,200,399,True,True,True,True
+73,6000,1000,600,200,200,399,True,True,True,True
+85,6000,1000,600,200,200,399,True,True,True,True
+90,6000,1000,600,200,200,399,True,True,True,True

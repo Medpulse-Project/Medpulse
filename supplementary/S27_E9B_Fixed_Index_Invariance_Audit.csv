@@ -1,0 +1,6 @@
+history_pct,worlds,patients,index_dates_identical,world_identifiers_identical,labels_identical,retained_worlds_per_patient,test_positive_worlds,latent_source
+55,6000,1000,True,True,True,6,399,simulation only
+65,6000,1000,True,True,True,6,399,simulation only
+73,6000,1000,True,True,True,6,399,simulation only
+85,6000,1000,True,True,True,6,399,simulation only
+90,6000,1000,True,True,True,6,399,simulation only

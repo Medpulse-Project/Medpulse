@@ -1,0 +1,2 @@
+# Experiments 1–5 — archival research code
+These archived scripts were copied unchanged from the original uploaded research archive. Some refer to original local paths (e.g. `/mnt/data`) or partner-oriented dataset names. They are provided for **internal provenance review** and must be cleaned, licensed, and checked for independent execution before GitHub publication. No private partner datasets are supplied in this preview.

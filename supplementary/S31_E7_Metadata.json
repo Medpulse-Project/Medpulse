@@ -1,0 +1,18 @@
+{
+  "experiment": "7",
+  "synthetic_only": true,
+  "seed": 20261018,
+  "benchmark": "archived Experiment 6 base replication 0",
+  "patients": {
+    "train": 600,
+    "calibration": 100,
+    "threshold": 100,
+    "test": 200
+  },
+  "n_predictors_from_actual_code": 22,
+  "archive_full_22_score_max_abs_error": 9.71445146547012e-17,
+  "bootstrap_replicates": 1250,
+  "multiple_comparison_adjustment": "none, exploratory",
+  "feature_selection": "prespecified from code; no selection on test patients",
+  "elapsed_seconds": 23.44566996599997
+}

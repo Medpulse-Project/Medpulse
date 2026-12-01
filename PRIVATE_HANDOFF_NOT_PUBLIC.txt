@@ -1,0 +1,4 @@
+Tawuniya controlled research handoff for manuscript review. NOT CLEARED FOR GITHUB PUBLIC.
+Synthetic CMS DE-SynPUF-derived records and generated patient/world-level predictions are included for reproducibility.
+No Tawuniya_Harmonized dataset, insurer-member claim dataset, or private original raw insurer dataset has been copied into this handoff.
+Do not redistribute individual synthetic records or run output files without governance review.

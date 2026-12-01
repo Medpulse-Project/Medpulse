@@ -1,0 +1,4 @@
+setting,target_event_sequences_equal_to_original,background_events_per_world,worlds
+background_3,True,3,6000
+background_5,True,5,6000
+background_7,True,7,6000

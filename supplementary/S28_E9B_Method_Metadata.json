@@ -1,0 +1,14 @@
+{
+  "experiment": "9B",
+  "synthetic_only": true,
+  "frozen_90pct_source_anchor": true,
+  "fixed_index_event_and_target_for_all_compared_history_fracs": true,
+  "retained_history_intervention": "for each fraction q, use latest max(8,floor(q * original-valid-source-event-count)) events drawn from the 90%-original-prefix; keep simulated suffix, target code, index date and labels unchanged",
+  "label_and_split_invariant": true,
+  "fit_all_models_independently": true,
+  "bootstrap_clusters": "200 beneficiary IDs",
+  "bootstrap_replications": 1250,
+  "unadjusted_intervals": true,
+  "not_primary": "post-review exploratory robustness analysis",
+  "clinical_validation": false
+}

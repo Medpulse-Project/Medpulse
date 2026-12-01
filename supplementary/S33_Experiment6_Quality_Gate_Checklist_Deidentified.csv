@@ -1,0 +1,25 @@
+quality_gate,passed,details
+exact original patient count,True,1000
+original valid supply event count,True,82764
+source valid supply for each event,True,
+source IDs match historic study,True,
+200 heldout patients,True,
+600 training patients,True,
+200 validation patients,True,
+6 episodes per patient,True,
+one unique episode id each,True,
+no feature NA/inf,True,
+pairwise patient split disjoint,True,
+latents preassigned and controls negative,True,
+latent target excludes identifiers and family,True,
+vectorized features match full chronological recomputation,True,132 independent audits
+fixed latent labels across base replicate 1,True,1200 matched episode worlds
+fixed latent labels across base replicate 2,True,1200 matched episode worlds
+fixed latent labels across shifted replicate 0,True,1200 matched episode worlds
+fixed latent labels across attenuated replicate 0,True,1200 matched episode worlds
+fixed latent labels across amplified replicate 0,True,1200 matched episode worlds
+saved model loads in fresh module,True,
+calibration / threshold patients disjoint,True,
+calibration/test patients disjoint,True,
+threshold/test patients disjoint,True,
+OOF training fold patient disjoint,True,0 overlapping patients in each GroupKFold

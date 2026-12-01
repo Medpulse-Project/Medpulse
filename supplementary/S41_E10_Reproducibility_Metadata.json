@@ -1,0 +1,67 @@
+{
+  "study": "Experiment 10 synthetic medication-event count sensitivity",
+  "substudies": {
+    "10A": {
+      "target_fills": [
+        5,
+        7,
+        9
+      ],
+      "background": "original latent-activity-conditioned 3+Poisson (capped at +6)",
+      "index_time_changes_with_target_count": true,
+      "independently_refitted": true
+    },
+    "10B": {
+      "fixed_source": "9-target-event simulation",
+      "target_suffixes_considered": [
+        5,
+        7,
+        9
+      ],
+      "same_patient_world_suffix_last_event": true,
+      "same_background_events": true,
+      "fixed_labels_target_index": true,
+      "independently_refitted": true,
+      "interpretation": "retained target-history information, not generated-event-count effect"
+    },
+    "10C": {
+      "target_fills": 5,
+      "background_fills": [
+        3,
+        5,
+        7
+      ],
+      "world_level_background_counts_balanced": true,
+      "same_target_suffix_dates_and_amounts": true,
+      "independently_refitted": true
+    }
+  },
+  "source": "CMS DE-SynPUF; simulated derived events and outcomes only",
+  "patient_split": {
+    "train": 600,
+    "calibration": 100,
+    "threshold_validation": 100,
+    "test": 200
+  },
+  "test_worlds": 1200,
+  "positives": 399,
+  "random_seed": 20261018,
+  "bootstrap_seed": 20261022,
+  "bootstrap_replicates": 1000,
+  "exploratory": true,
+  "multiplicity_adjustment": "None; unadjusted 95% percentile intervals",
+  "no_clinical_validation": true,
+  "limits": [
+    "generator-conditioned labels",
+    "unvalidated dispensing realism",
+    "single synthetic source cohort",
+    "10A changes the evaluation date and generated sequence",
+    "10B changes visible event history with fixed index",
+    "10C modifies background generation and cannot eliminate all other generator cues"
+  ],
+  "software": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3"
+  }
+}

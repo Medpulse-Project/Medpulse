@@ -1,0 +1,21 @@
+{
+  "prepared_for": "Tawuniya internal research reproducibility review",
+  "date": "2026-11-08",
+  "study": "MedPulse synthetic benchmark audit and robustness study",
+  "source": "CMS DE-SynPUF public synthetic events; original 1000 synthetic beneficiary subset only",
+  "modeling_events_prepared": 80764,
+  "valid_supply_events_prepared": 82764,
+  "beneficiaries": 1000,
+  "patient_split": [
+    600,
+    200,
+    200
+  ],
+  "e6_status": "previous rerun validated 2026-10-20; attached audit",
+  "e7_e10_status": "scripts+aggregates included; assembled clean end-to-end rerun not validated",
+  "legacy_status": "archival code and aggregates; full raw-input rerun not validated",
+  "real_insurer_claims_included": false,
+  "clinical_outcome_labels": false,
+  "complete_raw_cms_archive_included": false,
+  "public_release_approved": false
+}

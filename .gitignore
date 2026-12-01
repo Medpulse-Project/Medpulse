@@ -1,0 +1,21 @@
+# Never commit user-specific synthetic patient/world-level records or private partner data.
+input/
+**/input/
+**/private_*/
+private_work/
+**/results/
+**/models/
+**/*.joblib
+**/*.pkl
+**/*Tawuniya*
+**/*Proposal*436*
+**/*Data For Proposal*
+**/generated_chronological_events*.csv
+**/heldout_episode_predictions.csv
+**/episode_features_*.csv
+**/sensitivity_heldout_predictions.csv
+__pycache__/
+.venv/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store

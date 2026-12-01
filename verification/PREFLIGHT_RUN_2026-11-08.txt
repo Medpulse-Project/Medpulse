@@ -1,0 +1,12 @@
+$ /opt/pyvenv/bin/python tooling/preflight.py
+PASS: 41 supplementary files S1–S41, 36 parsed Python scripts, E6 runner present
+NOTE: This validates structure only. It does not execute experiment training or grant publication clearance.
+exitcode=0
+
+$ /opt/pyvenv/bin/python verification/smoke_e6.py
+PASS E6 generator smoke: 1000 synthetic patients, 82764 events, 6 worlds generated
+exitcode=0
+
+$ /opt/pyvenv/bin/python verification/verify_e6_archived_metrics.py
+PASS archived E6 aggregate table parity with S5; this does not rerun model fitting
+exitcode=0
